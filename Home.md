@@ -1,5 +1,7 @@
 # ** **การใช้งาน jenkins ร่วมกับ github** **
+## ------------------------------------------------------
 # _*ขึ้นตอนการติดตั้ง jenkins*_
+## ------------------------------------------------------
 ## 1. ดาวน์โหลด jemkens จากเว็บไซต์
 ## 2. ทำการติดตั้งตัวโปรแกรม
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/jk1.PNG" width="500">
@@ -30,7 +32,9 @@
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/jk18.PNG" width="500">
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/jk19.PNG" width="500">
 ##
+## ------------------------------------------------------
 # _*ทำให้ Jenkins สามารถ Pull code จาก GitHub ได้*_
+## ------------------------------------------------------
 ## 1. ทำการ create job โดยตั้งชื่อที่ต้องการ ในที่นี้ตั้งเป็น pull-code และเลือกเป็น Freestyle project
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull1.PNG" width="500">
 ## 2. เอาที่อยู่ของ github ที่เราต้องการ pull มาใส่ในช่อง Repository URL และตั้ง Branch Specifier เป็น main และตั้ง Poll SCM เป็น * * * * *
@@ -43,8 +47,10 @@
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull6.PNG" width="500">
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull7.PNG" width="500">
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull8.PNG" width="500">
-
+## 
+## ------------------------------------------------------
 # _*ทำให้ Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ ในที่นี้ยกตัวอย่างเป็น ภาษา python !!*_
+## ------------------------------------------------------
 ## ** โดยในที่นี้จะเป็นการอ่านไฟล์ python ที่เก็บไว้ใน github นะครับ **
 ## 1. ทำการสร้างไฟล์ python ไว้ในเครื่อง
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python1.PNG" width="500">
@@ -61,8 +67,10 @@
 ## 6. กด Build Now และ ดูผลลัพธ์ใน Console Output
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python8.PNG" width="500">
 ## _!!หมายเหตุ!!_ ต้องทำการลง plugins ก่อนนะครับ โดยไปที่ Manage Jenkins -> Manage plugins และทำการลง plugins ของ python
-
+##
+## ------------------------------------------------------
 # _*ทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้ !!*_
+## ------------------------------------------------------
 ## 1. ทำการติดตั้ง plugins Robot Framework โดยไปที่ Manage Jenkins -> Manage plugins -> Avaliable จากนั้นทำการ ดาวน์โหลดและติดตั้ง
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat1.PNG" width="500">
 ## 2. ทำการสร้างไฟล์ robot โดยในที่นี้จะเป็นการให้ทดสอบเป็น browser chrome และให้เปิดเว็บไซต์ youtube โดยตั้งชื่อไฟล์ เป็น UAT_youtube.robot ซึ่งจะเก็บในโฟล์เดอร์ robotframework
