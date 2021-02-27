@@ -70,4 +70,10 @@
 ## 3. ทำการ push ไฟล์ UAT_youtube.robot ไปบน github 
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat3.PNG" width="500">
 ## 4. ทำการ create job บน jenkins โดยตั้งชื่อที่ต้องการ ในที่นี้ตั้งเป็น UAT และเลือกเป็น Freestyle project
-## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat3.PNG" width="500">
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/robotframework/uat4.PNG" width="500">
+## 5. ทำการตั้งค่า job ที่สร้างขึ้น โดยเลือก Source Code Manament เป็น git  จากนั้นเอาที่อยู่ที่ใช้ในการเก็บไฟล์ robot บน github ที่เราต้องการมาใส่ในช่อง Repository URL ต่อมาทำการ Add Credentials โดยใส่ username,password ของgithub และตั้ง Branch Specifier เป็น main 
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/robotframework/uat5.PNG" width="500">
+## 6. ทำการตั้งค่าที่อยู่ที่จะใช้ในการเก็บไฟล์ผลลัพธ์จากการทำ UAT ไว้ในเครื่อง และกด Save
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/robotframework/uat6.PNG" width="500">
+## 7. ทำการ Build Now และจะได้ผลลัพธ์ตามนี้ 
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/robotframework/uat7.PNG" width="500">
