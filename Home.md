@@ -65,5 +65,9 @@
 # _*ทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้ !!*_
 ## 1. ทำการติดตั้ง plugins Robot Framework โดยไปที่ Manage Jenkins -> Manage plugins -> Avaliable จากนั้นทำการ ดาวน์โหลดและติดตั้ง
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat1.PNG" width="500">
-## 2. ทำการสร้างไฟล์ robot โดยในที่นี้จะเป็นการให้ทดสอบเป็น browser chrome และให้เปิดเว็บไซต์ youtube โดยตั้งชื่อไฟล์ เป็น UAT_youtube.robot
+## 2. ทำการสร้างไฟล์ robot โดยในที่นี้จะเป็นการให้ทดสอบเป็น browser chrome และให้เปิดเว็บไซต์ youtube โดยตั้งชื่อไฟล์ เป็น UAT_youtube.robot ซึ่งจะเก็บในโฟล์เดอร์ robotframework
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat2.PNG" width="500">
+## 3. ทำการ push ไฟล์ UAT_youtube.robot ไปบน github 
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat3.PNG" width="500">
+## 4. ทำการ create job บน jenkins โดยตั้งชื่อที่ต้องการ ในที่นี้ตั้งเป็น UAT และเลือกเป็น Freestyle project
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat3.PNG" width="500">
