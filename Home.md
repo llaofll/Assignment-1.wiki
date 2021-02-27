@@ -61,3 +61,9 @@
 ## 6. กด Build Now และ ดูผลลัพธ์ใน Console Output
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python8.PNG" width="500">
 ## _!!หมายเหตุ!!_ ต้องทำการลง plugins ก่อนนะครับ โดยไปที่ Manage Jenkins -> Manage plugins และทำการลง plugins ของ python
+
+# _*ทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้ !!*_
+## 1. ทำการติดตั้ง plugins Robot Framework โดยไปที่ Manage Jenkins -> Manage plugins -> Avaliable จากนั้นทำการ ดาวน์โหลดและติดตั้ง
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat1.PNG" width="500">
+## 2. ทำการสร้างไฟล์ robot โดยในที่นี้จะเป็นการให้ทดสอบเป็น browser chrome และให้เป็น youtube
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/uat1.PNG" width="500">
