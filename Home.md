@@ -43,3 +43,21 @@
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull6.PNG" width="500">
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull7.PNG" width="500">
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/pull8.PNG" width="500">
+
+# _*ทำให้ Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ ในที่นี้ยกตัวอย่างเป็น ภาษา python !!*_
+## ** โดยในที่นี้จะเป็นการอ่านไฟล์ python ที่เก็บไว้ใน github นะครับ **
+## 1. ทำการสร้างไฟล์ python ไว้ในเครื่อง
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python1.PNG" width="500">
+## 2. ทำการ push ไฟล์ python จากในเครื่อง ไปเก็บไว้บน github และจะได้ไฟล์ python ชื่อ python.py ตามที่ตั้งไว้มาอยู่บน github
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python2.PNG" width="500">
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python3.PNG" width="500">
+## 3. ทดลอง pull จากที่สร้างไว้ในด้านบน เพื่อเช็คว่ามีไฟล์จริง
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python4.PNG" width="500">
+## 4. ทำการ create job โดยตั้งชื่อที่ต้องการ ในที่นี้ตั้งเป็น python_git และเลือกเป็น Freestyle project
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python5.PNG" width="500">
+## 5. ทำการตั้งค่า โดยเลือก Source Code Manament เป็น git  จากนั้นเอาที่อยู่ของ github ที่เราต้องการ pull มาใส่ในช่อง Repository URL และตั้ง Branch Specifier เป็น main และทำการตั้งค่า Execute Windows batch command เป็นตัวไว้ใช้ในการอ่านไฟล์ หรือจะทดสอบรัน สคริปโดยตรงเลยในช่อง Execute Python script โดยใส่คำสั่ง python ลงไป และทำการ save
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python6.PNG" width="500">
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python7.PNG" width="500">
+## 6. กด Build Now และ ดูผลลัพธ์ใน Console Output
+## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python8.PNG" width="500">
+## หมายเหตุต้องทำการลง plugins ก่อนนะครับ โดยไปที่ Manage Jenkins -> Manage plugins และทำการลง plugins ของ python
