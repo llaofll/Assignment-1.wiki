@@ -66,7 +66,7 @@
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python7.PNG" width="500">
 ## 6. กด Build Now และ ดูผลลัพธ์ใน Console Output
 ## <img src="https://github.com/llaofll/Assignment-1/blob/main/image_jenkins/python8.PNG" width="500">
-## _!!หมายเหตุ!!_ ต้องทำการลง plugins ก่อนนะครับ โดยไปที่ Manage Jenkins -> Manage plugins และทำการลง plugins ของ python
+## _!!หมายเหตุ!!_ ต้องทำการลง plugins ก่อนนะครับ โดยไปที่ Manage Jenkins -> Manage plugins -> Avaliable และทำการลง plugins ของ python
 ##
 ## ------------------------------------------------------
 # _*ทำให้ Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้ !!*_
